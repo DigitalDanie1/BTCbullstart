@@ -1,11 +1,8 @@
 {
-  "checkedAt": "2027-01-01T00:02:38.486Z",
+  "checkedAt": "2027-01-01T23:58:05.851Z",
   "through": "2027-01-01",
   "timezone": "UTC",
-  "failures": [
-    "Error: fear: HTTP 429",
-    "Error: latest: HTTP 429"
-  ],
+  "failures": [],
   "rows": [
     {
       "date": "2026-09-23",
@@ -28,13 +25,13 @@
         "fear": {
           "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical?limit=500",
           "observedAt": "2026-09-23T00:00:00.000Z",
-          "retrievedAt": "2026-12-31T04:17:22.114Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         },
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2026-09-23T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         }
       }
@@ -60,13 +57,13 @@
         "fear": {
           "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical?limit=500",
           "observedAt": "2026-09-24T00:00:00.000Z",
-          "retrievedAt": "2026-12-31T04:17:22.114Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         },
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2026-09-24T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         }
       }
@@ -92,13 +89,13 @@
         "fear": {
           "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical?limit=500",
           "observedAt": "2026-09-25T00:00:00.000Z",
-          "retrievedAt": "2026-12-31T04:17:22.114Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         },
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2026-09-25T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         }
       }
@@ -124,13 +121,13 @@
         "fear": {
           "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical?limit=500",
           "observedAt": "2026-09-26T00:00:00.000Z",
-          "retrievedAt": "2026-12-31T04:17:22.114Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         },
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2026-09-26T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         }
       }
@@ -156,13 +153,13 @@
         "fear": {
           "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical?limit=500",
           "observedAt": "2026-09-27T00:00:00.000Z",
-          "retrievedAt": "2026-12-31T04:17:22.114Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         },
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2026-09-27T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         }
       }
@@ -188,13 +185,13 @@
         "fear": {
           "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical?limit=500",
           "observedAt": "2026-09-28T00:00:00.000Z",
-          "retrievedAt": "2026-12-31T04:17:22.114Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         },
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2026-09-28T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         }
       }
@@ -220,13 +217,13 @@
         "fear": {
           "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical?limit=500",
           "observedAt": "2026-09-29T00:00:00.000Z",
-          "retrievedAt": "2026-12-31T04:17:22.114Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         },
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2026-09-29T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         }
       }
@@ -252,13 +249,13 @@
         "fear": {
           "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical?limit=500",
           "observedAt": "2026-09-30T00:00:00.000Z",
-          "retrievedAt": "2026-12-31T04:17:22.114Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         },
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2026-09-30T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         }
       }
@@ -284,13 +281,13 @@
         "fear": {
           "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical?limit=500",
           "observedAt": "2026-10-01T00:00:00.000Z",
-          "retrievedAt": "2026-12-31T04:17:22.114Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         },
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2026-10-01T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         }
       }
@@ -316,13 +313,13 @@
         "fear": {
           "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical?limit=500",
           "observedAt": "2026-10-02T00:00:00.000Z",
-          "retrievedAt": "2026-12-31T04:17:22.114Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         },
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2026-10-02T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         }
       }
@@ -348,13 +345,13 @@
         "fear": {
           "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical?limit=500",
           "observedAt": "2026-10-03T00:00:00.000Z",
-          "retrievedAt": "2026-12-31T04:17:22.114Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         },
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2026-10-03T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         }
       }
@@ -380,13 +377,13 @@
         "fear": {
           "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical?limit=500",
           "observedAt": "2026-10-04T00:00:00.000Z",
-          "retrievedAt": "2026-12-31T04:17:22.114Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         },
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2026-10-04T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         }
       }
@@ -412,13 +409,13 @@
         "fear": {
           "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical?limit=500",
           "observedAt": "2026-10-05T00:00:00.000Z",
-          "retrievedAt": "2026-12-31T04:17:22.114Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         },
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2026-10-05T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         }
       }
@@ -444,13 +441,13 @@
         "fear": {
           "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical?limit=500",
           "observedAt": "2026-10-06T00:00:00.000Z",
-          "retrievedAt": "2026-12-31T04:17:22.114Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         },
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2026-10-06T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         }
       }
@@ -476,13 +473,13 @@
         "fear": {
           "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical?limit=500",
           "observedAt": "2026-10-07T00:00:00.000Z",
-          "retrievedAt": "2026-12-31T04:17:22.114Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         },
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2026-10-07T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         }
       }
@@ -508,13 +505,13 @@
         "fear": {
           "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical?limit=500",
           "observedAt": "2026-10-08T00:00:00.000Z",
-          "retrievedAt": "2026-12-31T04:17:22.114Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         },
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2026-10-08T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         }
       }
@@ -540,13 +537,13 @@
         "fear": {
           "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical?limit=500",
           "observedAt": "2026-10-09T00:00:00.000Z",
-          "retrievedAt": "2026-12-31T04:17:22.114Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         },
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2026-10-09T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         }
       }
@@ -572,13 +569,13 @@
         "fear": {
           "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical?limit=500",
           "observedAt": "2026-10-10T00:00:00.000Z",
-          "retrievedAt": "2026-12-31T04:17:22.114Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         },
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2026-10-10T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         }
       }
@@ -604,13 +601,13 @@
         "fear": {
           "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical?limit=500",
           "observedAt": "2026-10-11T00:00:00.000Z",
-          "retrievedAt": "2026-12-31T04:17:22.114Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         },
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2026-10-11T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         }
       }
@@ -636,13 +633,13 @@
         "fear": {
           "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical?limit=500",
           "observedAt": "2026-10-12T00:00:00.000Z",
-          "retrievedAt": "2026-12-31T04:17:22.114Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         },
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2026-10-12T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         }
       }
@@ -668,13 +665,13 @@
         "fear": {
           "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical?limit=500",
           "observedAt": "2026-10-13T00:00:00.000Z",
-          "retrievedAt": "2026-12-31T04:17:22.114Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         },
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2026-10-13T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         }
       }
@@ -700,13 +697,13 @@
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2026-10-14T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         },
         "fear": {
           "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical?limit=500",
           "observedAt": "2026-10-14T00:00:00.000Z",
-          "retrievedAt": "2026-12-31T04:17:22.114Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         }
       }
@@ -732,13 +729,13 @@
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2026-10-15T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         },
         "fear": {
           "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical?limit=500",
           "observedAt": "2026-10-15T00:00:00.000Z",
-          "retrievedAt": "2026-12-31T04:17:22.114Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         }
       }
@@ -764,13 +761,13 @@
         "fear": {
           "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical?limit=500",
           "observedAt": "2026-10-16T00:00:00.000Z",
-          "retrievedAt": "2026-12-31T04:17:22.114Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         },
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2026-10-16T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         }
       }
@@ -796,13 +793,13 @@
         "fear": {
           "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical?limit=500",
           "observedAt": "2026-10-17T00:00:00.000Z",
-          "retrievedAt": "2026-12-31T04:17:22.114Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         },
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2026-10-17T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         }
       }
@@ -828,13 +825,13 @@
         "fear": {
           "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical?limit=500",
           "observedAt": "2026-10-18T00:00:00.000Z",
-          "retrievedAt": "2026-12-31T04:17:22.114Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         },
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2026-10-18T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         }
       }
@@ -860,13 +857,13 @@
         "fear": {
           "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical?limit=500",
           "observedAt": "2026-10-19T00:00:00.000Z",
-          "retrievedAt": "2026-12-31T04:17:22.114Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         },
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2026-10-19T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         }
       }
@@ -892,13 +889,13 @@
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2026-10-20T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         },
         "fear": {
           "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical?limit=500",
           "observedAt": "2026-10-20T00:00:00.000Z",
-          "retrievedAt": "2026-12-31T04:17:22.114Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         }
       }
@@ -924,13 +921,13 @@
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2026-10-21T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         },
         "fear": {
           "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical?limit=500",
           "observedAt": "2026-10-21T00:00:00.000Z",
-          "retrievedAt": "2026-12-31T04:17:22.114Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         }
       }
@@ -956,13 +953,13 @@
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2026-10-22T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         },
         "fear": {
           "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical?limit=500",
           "observedAt": "2026-10-22T00:00:00.000Z",
-          "retrievedAt": "2026-12-31T04:17:22.114Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         }
       }
@@ -988,13 +985,13 @@
         "fear": {
           "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical?limit=500",
           "observedAt": "2026-10-23T00:00:00.000Z",
-          "retrievedAt": "2026-12-31T04:17:22.114Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         },
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2026-10-23T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         }
       }
@@ -1020,13 +1017,13 @@
         "fear": {
           "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical?limit=500",
           "observedAt": "2026-10-24T00:00:00.000Z",
-          "retrievedAt": "2026-12-31T04:17:22.114Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         },
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2026-10-24T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         }
       }
@@ -1052,13 +1049,13 @@
         "fear": {
           "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical?limit=500",
           "observedAt": "2026-10-25T00:00:00.000Z",
-          "retrievedAt": "2026-12-31T04:17:22.114Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         },
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2026-10-25T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         }
       }
@@ -1084,13 +1081,13 @@
         "fear": {
           "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical?limit=500",
           "observedAt": "2026-10-26T00:00:00.000Z",
-          "retrievedAt": "2026-12-31T04:17:22.114Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         },
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2026-10-26T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         }
       }
@@ -1116,13 +1113,13 @@
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2026-10-27T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         },
         "fear": {
           "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical?limit=500",
           "observedAt": "2026-10-27T00:00:00.000Z",
-          "retrievedAt": "2026-12-31T04:17:22.114Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         }
       }
@@ -1148,13 +1145,13 @@
         "fear": {
           "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical?limit=500",
           "observedAt": "2026-10-28T00:00:00.000Z",
-          "retrievedAt": "2026-12-31T04:17:22.114Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         },
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2026-10-28T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         }
       }
@@ -1180,13 +1177,13 @@
         "fear": {
           "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical?limit=500",
           "observedAt": "2026-10-29T00:00:00.000Z",
-          "retrievedAt": "2026-12-31T04:17:22.114Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         },
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2026-10-29T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         }
       }
@@ -1212,13 +1209,13 @@
         "fear": {
           "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical?limit=500",
           "observedAt": "2026-10-30T00:00:00.000Z",
-          "retrievedAt": "2026-12-31T04:17:22.114Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         },
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2026-10-30T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         }
       }
@@ -1244,13 +1241,13 @@
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2026-10-31T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         },
         "fear": {
           "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical?limit=500",
           "observedAt": "2026-10-31T00:00:00.000Z",
-          "retrievedAt": "2026-12-31T04:17:22.114Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         }
       }
@@ -1276,13 +1273,13 @@
         "fear": {
           "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical?limit=500",
           "observedAt": "2026-11-01T00:00:00.000Z",
-          "retrievedAt": "2026-12-31T04:17:22.114Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         },
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2026-11-01T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         }
       }
@@ -1308,13 +1305,13 @@
         "fear": {
           "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical?limit=500",
           "observedAt": "2026-11-02T00:00:00.000Z",
-          "retrievedAt": "2026-12-31T04:17:22.114Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         },
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2026-11-02T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         }
       }
@@ -1340,13 +1337,13 @@
         "fear": {
           "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical?limit=500",
           "observedAt": "2026-11-03T00:00:00.000Z",
-          "retrievedAt": "2026-12-31T04:17:22.114Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         },
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2026-11-03T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         }
       }
@@ -1372,13 +1369,13 @@
         "fear": {
           "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical?limit=500",
           "observedAt": "2026-11-04T00:00:00.000Z",
-          "retrievedAt": "2026-12-31T04:17:22.114Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         },
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2026-11-04T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         }
       }
@@ -1404,13 +1401,13 @@
         "fear": {
           "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical?limit=500",
           "observedAt": "2026-11-05T00:00:00.000Z",
-          "retrievedAt": "2026-12-31T04:17:22.114Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         },
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2026-11-05T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         }
       }
@@ -1436,13 +1433,13 @@
         "fear": {
           "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical?limit=500",
           "observedAt": "2026-11-06T00:00:00.000Z",
-          "retrievedAt": "2026-12-31T04:17:22.114Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         },
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2026-11-06T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         }
       }
@@ -1468,13 +1465,13 @@
         "fear": {
           "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical?limit=500",
           "observedAt": "2026-11-07T00:00:00.000Z",
-          "retrievedAt": "2026-12-31T04:17:22.114Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         },
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2026-11-07T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         }
       }
@@ -1500,13 +1497,13 @@
         "fear": {
           "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical?limit=500",
           "observedAt": "2026-11-08T00:00:00.000Z",
-          "retrievedAt": "2026-12-31T04:17:22.114Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         },
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2026-11-08T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         }
       }
@@ -1532,13 +1529,13 @@
         "fear": {
           "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical?limit=500",
           "observedAt": "2026-11-09T00:00:00.000Z",
-          "retrievedAt": "2026-12-31T04:17:22.114Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         },
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2026-11-09T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         }
       }
@@ -1564,13 +1561,13 @@
         "fear": {
           "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical?limit=500",
           "observedAt": "2026-11-10T00:00:00.000Z",
-          "retrievedAt": "2026-12-31T04:17:22.114Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         },
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2026-11-10T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         }
       }
@@ -1596,13 +1593,13 @@
         "fear": {
           "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical?limit=500",
           "observedAt": "2026-11-11T00:00:00.000Z",
-          "retrievedAt": "2026-12-31T04:17:22.114Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         },
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2026-11-11T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         }
       }
@@ -1628,13 +1625,13 @@
         "fear": {
           "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical?limit=500",
           "observedAt": "2026-11-12T00:00:00.000Z",
-          "retrievedAt": "2026-12-31T04:17:22.114Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         },
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2026-11-12T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         }
       }
@@ -1660,13 +1657,13 @@
         "fear": {
           "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical?limit=500",
           "observedAt": "2026-11-13T00:00:00.000Z",
-          "retrievedAt": "2026-12-31T04:17:22.114Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         },
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2026-11-13T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         }
       }
@@ -1692,13 +1689,13 @@
         "fear": {
           "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical?limit=500",
           "observedAt": "2026-11-14T00:00:00.000Z",
-          "retrievedAt": "2026-12-31T04:17:22.114Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         },
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2026-11-14T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         }
       }
@@ -1724,13 +1721,13 @@
         "fear": {
           "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical?limit=500",
           "observedAt": "2026-11-15T00:00:00.000Z",
-          "retrievedAt": "2026-12-31T04:17:22.114Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         },
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2026-11-15T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         }
       }
@@ -1756,13 +1753,13 @@
         "fear": {
           "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical?limit=500",
           "observedAt": "2026-11-16T00:00:00.000Z",
-          "retrievedAt": "2026-12-31T04:17:22.114Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         },
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2026-11-16T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         }
       }
@@ -1788,13 +1785,13 @@
         "fear": {
           "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical?limit=500",
           "observedAt": "2026-11-17T00:00:00.000Z",
-          "retrievedAt": "2026-12-31T04:17:22.114Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         },
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2026-11-17T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         }
       }
@@ -1820,13 +1817,13 @@
         "fear": {
           "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical?limit=500",
           "observedAt": "2026-11-18T00:00:00.000Z",
-          "retrievedAt": "2026-12-31T04:17:22.114Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         },
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2026-11-18T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         }
       }
@@ -1852,13 +1849,13 @@
         "fear": {
           "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical?limit=500",
           "observedAt": "2026-11-19T00:00:00.000Z",
-          "retrievedAt": "2026-12-31T04:17:22.114Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         },
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2026-11-19T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         }
       }
@@ -1884,13 +1881,13 @@
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2026-11-20T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         },
         "fear": {
           "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical?limit=500",
           "observedAt": "2026-11-20T00:00:00.000Z",
-          "retrievedAt": "2026-12-31T04:17:22.114Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         }
       }
@@ -1916,13 +1913,13 @@
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2026-11-21T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         },
         "fear": {
           "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical?limit=500",
           "observedAt": "2026-11-21T00:00:00.000Z",
-          "retrievedAt": "2026-12-31T04:17:22.114Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         }
       }
@@ -1948,13 +1945,13 @@
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2026-11-22T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         },
         "fear": {
           "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical?limit=500",
           "observedAt": "2026-11-22T00:00:00.000Z",
-          "retrievedAt": "2026-12-31T04:17:22.114Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         }
       }
@@ -1980,13 +1977,13 @@
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2026-11-23T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         },
         "fear": {
           "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical?limit=500",
           "observedAt": "2026-11-23T00:00:00.000Z",
-          "retrievedAt": "2026-12-31T04:17:22.114Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         }
       }
@@ -2012,13 +2009,13 @@
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2026-11-24T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         },
         "fear": {
           "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical?limit=500",
           "observedAt": "2026-11-24T00:00:00.000Z",
-          "retrievedAt": "2026-12-31T04:17:22.114Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         }
       }
@@ -2044,13 +2041,13 @@
         "fear": {
           "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical?limit=500",
           "observedAt": "2026-11-25T00:00:00.000Z",
-          "retrievedAt": "2026-12-31T04:17:22.114Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         },
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2026-11-25T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         }
       }
@@ -2076,13 +2073,13 @@
         "fear": {
           "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical?limit=500",
           "observedAt": "2026-11-26T00:00:00.000Z",
-          "retrievedAt": "2026-12-31T04:17:22.114Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         },
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2026-11-26T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         }
       }
@@ -2108,13 +2105,13 @@
         "fear": {
           "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical?limit=500",
           "observedAt": "2026-11-27T00:00:00.000Z",
-          "retrievedAt": "2026-12-31T04:17:22.114Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         },
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2026-11-27T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         }
       }
@@ -2140,13 +2137,13 @@
         "fear": {
           "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical?limit=500",
           "observedAt": "2026-11-28T00:00:00.000Z",
-          "retrievedAt": "2026-12-31T04:17:22.114Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         },
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2026-11-28T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         }
       }
@@ -2172,13 +2169,13 @@
         "fear": {
           "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical?limit=500",
           "observedAt": "2026-11-29T00:00:00.000Z",
-          "retrievedAt": "2026-12-31T04:17:22.114Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         },
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2026-11-29T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         }
       }
@@ -2204,13 +2201,13 @@
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2026-11-30T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         },
         "fear": {
           "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical?limit=500",
           "observedAt": "2026-11-30T00:00:00.000Z",
-          "retrievedAt": "2026-12-31T04:17:22.114Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         }
       }
@@ -2236,13 +2233,13 @@
         "fear": {
           "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical?limit=500",
           "observedAt": "2026-12-01T00:00:00.000Z",
-          "retrievedAt": "2026-12-31T04:17:22.114Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         },
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2026-12-01T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         }
       }
@@ -2268,13 +2265,13 @@
         "fear": {
           "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical?limit=500",
           "observedAt": "2026-12-02T00:00:00.000Z",
-          "retrievedAt": "2026-12-31T04:17:22.114Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         },
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2026-12-02T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         }
       }
@@ -2300,13 +2297,13 @@
         "fear": {
           "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical?limit=500",
           "observedAt": "2026-12-03T00:00:00.000Z",
-          "retrievedAt": "2026-12-31T04:17:22.114Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         },
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2026-12-03T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         }
       }
@@ -2332,13 +2329,13 @@
         "fear": {
           "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical?limit=500",
           "observedAt": "2026-12-04T00:00:00.000Z",
-          "retrievedAt": "2026-12-31T04:17:22.114Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         },
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2026-12-04T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         }
       }
@@ -2364,13 +2361,13 @@
         "fear": {
           "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical?limit=500",
           "observedAt": "2026-12-05T00:00:00.000Z",
-          "retrievedAt": "2026-12-31T04:17:22.114Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         },
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2026-12-05T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         }
       }
@@ -2396,13 +2393,13 @@
         "fear": {
           "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical?limit=500",
           "observedAt": "2026-12-06T00:00:00.000Z",
-          "retrievedAt": "2026-12-31T04:17:22.114Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         },
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2026-12-06T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         }
       }
@@ -2428,13 +2425,13 @@
         "fear": {
           "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical?limit=500",
           "observedAt": "2026-12-07T00:00:00.000Z",
-          "retrievedAt": "2026-12-31T04:17:22.114Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         },
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2026-12-07T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         }
       }
@@ -2460,13 +2457,13 @@
         "fear": {
           "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical?limit=500",
           "observedAt": "2026-12-08T00:00:00.000Z",
-          "retrievedAt": "2026-12-31T04:17:22.114Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         },
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2026-12-08T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         }
       }
@@ -2492,13 +2489,13 @@
         "fear": {
           "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical?limit=500",
           "observedAt": "2026-12-09T00:00:00.000Z",
-          "retrievedAt": "2026-12-31T04:17:22.114Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         },
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2026-12-09T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         }
       }
@@ -2524,13 +2521,13 @@
         "fear": {
           "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical?limit=500",
           "observedAt": "2026-12-10T00:00:00.000Z",
-          "retrievedAt": "2026-12-31T04:17:22.114Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         },
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2026-12-10T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         }
       }
@@ -2556,13 +2553,13 @@
         "fear": {
           "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical?limit=500",
           "observedAt": "2026-12-11T00:00:00.000Z",
-          "retrievedAt": "2026-12-31T04:17:22.114Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         },
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2026-12-11T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         }
       }
@@ -2588,13 +2585,13 @@
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2026-12-12T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         },
         "fear": {
           "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical?limit=500",
           "observedAt": "2026-12-12T00:00:00.000Z",
-          "retrievedAt": "2026-12-31T04:17:22.114Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         }
       }
@@ -2620,13 +2617,13 @@
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2026-12-13T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         },
         "fear": {
           "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical?limit=500",
           "observedAt": "2026-12-13T00:00:00.000Z",
-          "retrievedAt": "2026-12-31T04:17:22.114Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         }
       }
@@ -2652,13 +2649,13 @@
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2026-12-14T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         },
         "fear": {
           "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical?limit=500",
           "observedAt": "2026-12-14T00:00:00.000Z",
-          "retrievedAt": "2026-12-31T04:17:22.114Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         }
       }
@@ -2684,13 +2681,13 @@
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2026-12-15T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         },
         "fear": {
           "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical?limit=500",
           "observedAt": "2026-12-15T00:00:00.000Z",
-          "retrievedAt": "2026-12-31T04:17:22.114Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         }
       }
@@ -2716,13 +2713,13 @@
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2026-12-16T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         },
         "fear": {
           "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical?limit=500",
           "observedAt": "2026-12-16T00:00:00.000Z",
-          "retrievedAt": "2026-12-31T04:17:22.114Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         }
       }
@@ -2748,13 +2745,13 @@
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2026-12-17T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         },
         "fear": {
           "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical?limit=500",
           "observedAt": "2026-12-17T00:00:00.000Z",
-          "retrievedAt": "2026-12-31T04:17:22.114Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         }
       }
@@ -2780,13 +2777,13 @@
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2026-12-18T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         },
         "fear": {
           "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical?limit=500",
           "observedAt": "2026-12-18T00:00:00.000Z",
-          "retrievedAt": "2026-12-31T04:17:22.114Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         }
       }
@@ -2812,13 +2809,13 @@
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2026-12-19T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         },
         "fear": {
           "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical?limit=500",
           "observedAt": "2026-12-19T00:00:00.000Z",
-          "retrievedAt": "2026-12-31T04:17:22.114Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         }
       }
@@ -2844,13 +2841,13 @@
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2026-12-20T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         },
         "fear": {
           "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical?limit=500",
           "observedAt": "2026-12-20T00:00:00.000Z",
-          "retrievedAt": "2026-12-31T04:17:22.114Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         }
       }
@@ -2876,13 +2873,13 @@
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2026-12-21T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         },
         "fear": {
           "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical?limit=500",
           "observedAt": "2026-12-21T00:00:00.000Z",
-          "retrievedAt": "2026-12-31T04:17:22.114Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         }
       }
@@ -2908,13 +2905,13 @@
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2026-12-22T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         },
         "fear": {
           "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical?limit=500",
           "observedAt": "2026-12-22T00:00:00.000Z",
-          "retrievedAt": "2026-12-31T04:17:22.114Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         }
       }
@@ -2940,13 +2937,13 @@
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2026-12-23T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         },
         "fear": {
           "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical?limit=500",
           "observedAt": "2026-12-23T00:00:00.000Z",
-          "retrievedAt": "2026-12-31T04:17:22.114Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         }
       }
@@ -2972,13 +2969,13 @@
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2026-12-24T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         },
         "fear": {
           "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical?limit=500",
           "observedAt": "2026-12-24T00:00:00.000Z",
-          "retrievedAt": "2026-12-31T04:17:22.114Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         }
       }
@@ -3004,13 +3001,13 @@
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2026-12-25T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         },
         "fear": {
           "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical?limit=500",
           "observedAt": "2026-12-25T00:00:00.000Z",
-          "retrievedAt": "2026-12-31T04:17:22.114Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         }
       }
@@ -3036,13 +3033,13 @@
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2026-12-26T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         },
         "fear": {
           "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical?limit=500",
           "observedAt": "2026-12-26T00:00:00.000Z",
-          "retrievedAt": "2026-12-31T04:17:22.114Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         }
       }
@@ -3068,13 +3065,13 @@
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2026-12-27T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         },
         "fear": {
           "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical?limit=500",
           "observedAt": "2026-12-27T00:00:00.000Z",
-          "retrievedAt": "2026-12-31T04:17:22.114Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         }
       }
@@ -3100,13 +3097,13 @@
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2026-12-28T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         },
         "fear": {
           "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical?limit=500",
           "observedAt": "2026-12-28T00:00:00.000Z",
-          "retrievedAt": "2026-12-31T04:17:22.114Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         }
       }
@@ -3132,13 +3129,13 @@
         "fear": {
           "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical?limit=500",
           "observedAt": "2026-12-29T00:00:00.000Z",
-          "retrievedAt": "2026-12-31T04:17:22.114Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         },
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2026-12-29T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         }
       }
@@ -3164,13 +3161,13 @@
         "fear": {
           "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical?limit=500",
           "observedAt": "2026-12-30T00:00:00.000Z",
-          "retrievedAt": "2026-12-31T04:17:22.114Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         },
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2026-12-30T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         }
       }
@@ -3189,20 +3186,20 @@
       "premium": null,
       "dominance": null,
       "mvrv": null,
-      "fear": 17,
+      "fear": 14,
       "btcKrw": 66748000,
       "note": "원본 집계 기준과 날짜별 수치가 확인되지 않은 항목은 미제공",
       "sources": {
         "fear": {
-          "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/latest",
-          "observedAt": "2026-12-31T04:08:10.019Z",
-          "retrievedAt": "2026-12-31T04:17:22.114Z",
-          "provisional": true
+          "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical?limit=500",
+          "observedAt": "2026-12-31T00:00:00.000Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
+          "provisional": false
         },
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2026-12-31T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": false
         }
       }
@@ -3221,14 +3218,20 @@
       "premium": null,
       "dominance": null,
       "mvrv": null,
-      "fear": null,
-      "btcKrw": 66748000,
+      "fear": 13,
+      "btcKrw": 64418000,
       "note": "원본 집계 기준과 날짜별 수치가 확인되지 않은 항목은 미제공",
       "sources": {
         "btcKrw": {
           "url": "https://api.upbit.com/v1/candles/days?market=KRW-BTC&count=200&to=2027-01-02T00:00:00.000Z",
           "observedAt": "2027-01-01T00:00:00Z",
-          "retrievedAt": "2027-01-01T00:02:38.486Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
+          "provisional": true
+        },
+        "fear": {
+          "url": "https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/latest",
+          "observedAt": "2027-01-01T23:53:10.028Z",
+          "retrievedAt": "2027-01-01T23:58:05.851Z",
           "provisional": true
         }
       }
